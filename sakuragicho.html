@@ -285,6 +285,48 @@
   .area-nav a.current{background:var(--navy);border-color:var(--navy);color:#fff}
   @media (prefers-color-scheme: dark){.area-nav a.current{background:#2b4a73;border-color:#2b4a73}}
   .area-nav a .here{font-size:11px;font-weight:700;opacity:.85}
+  /* Patrol report */
+  .patrol-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .patrol-intro{color:var(--muted);margin:0 0 20px;font-size:15px;max-width:860px}
+  .patrol-intro b{color:var(--ink)}
+  .hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 26px}
+  @media(max-width:860px){.hl-grid{grid-template-columns:1fr}}
+  .hl-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .hl-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .hl-visual{aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:18px}
+  @media (prefers-color-scheme: dark){.hl-visual{background:linear-gradient(135deg,#1d2c44,#2b4a73)}}
+  .hl-visual .big{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:23px;line-height:1.35}
+  .hl-visual .small{font-size:12.5px;font-weight:700;color:#bcd2ec;letter-spacing:.05em}
+  .hl-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .hl-badge{align-self:flex-start;background:var(--accent);color:#fff;font-size:11.5px;font-weight:900;letter-spacing:.05em;padding:3px 10px;border-radius:999px}
+  .hl-body h3{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:17.5px;line-height:1.45}
+  .hl-body p{margin:0;font-size:13.5px;color:var(--muted)}
+  .hl-price{margin-top:auto;padding-top:8px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:20px;color:var(--accent);line-height:1.3}
+  .hl-price small{display:block;font-size:12px;color:var(--muted);font-weight:700}
+  .patrol h3.sub{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:19px;margin:26px 0 14px;display:flex;align-items:center;gap:9px}
+  .patrol h3.sub::before{content:"";width:5px;height:21px;background:var(--gold);border-radius:99px;flex:none}
+  .pr-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:820px){.pr-grid{grid-template-columns:1fr}}
+  .pr-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+  .pr-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .pr-head .num{margin-top:0}
+  .pr-head h4{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16.5px;line-height:1.4}
+  .pr-card>p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+  .pr-prices{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .pr-prices li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--surface2);border-radius:10px;padding:7px 12px;font-size:13.5px}
+  .pr-prices .yen{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16px;color:var(--accent);white-space:nowrap}
+  .pr-prices .yen small{font-size:11px;color:var(--muted);font-weight:700}
+  .route-flow{list-style:none;margin:0;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .route-flow li{display:inline-flex;align-items:center;gap:8px}
+  .route-flow .stop{background:var(--chip);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700}
+  .route-flow .stop b{color:var(--accent);margin-right:6px;font-family:"Zen Kaku Gothic New",sans-serif}
+  .route-flow .arrow{color:var(--gold);font-weight:900}
+  .route-note{margin:12px 2px 0;font-size:14px;color:var(--muted)}
+  .patrol-video{margin-top:22px;background:var(--navy);border-radius:var(--radius);padding:20px 22px;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;box-shadow:var(--shadow)}
+  @media (prefers-color-scheme: dark){.patrol-video{background:#1d2c44}}
+  .patrol-video p{margin:0;font-size:14.5px;color:#e6eef8}
+  .patrol-video p b{color:#fff}
+  .patrol-note{margin:14px 2px 0;font-size:12.5px;color:var(--muted)}
   /* Signature24 badges */
   .badges{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
   .s24{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;border-radius:999px;padding:4px 11px;line-height:1.5}
@@ -327,7 +369,7 @@
       <div class="stat"><b>徒歩8〜15分</b><span>駅からの距離</span></div>
       <div class="stat"><b>約45分</b><span>4店を巡る徒歩合計</span></div>
     </div>
-    <p class="last-updated">最終更新日：2026年11月25日</p>
+    <p class="last-updated">最終更新日：2026年12月12日</p>
     <figure class="hero-photo">
       <img src="assets/station-sakuragicho.jpg" alt="「JR 桜木町駅 Sakuragicho Station」の看板があるJR桜木町駅の駅舎（東口・みなとみらい方面）" width="800" height="225" />
     </figure>
@@ -337,15 +379,106 @@
     <h2 id="latest-video-title">桜木町エリアの最新の在庫速報動画</h2>
     <p class="sec-lead">このエリアの最新の【ガンプラ在庫速報】です。サムネイルを押すと、その場で動画が再生されます。</p>
     <div class="video-card">
-      <button type="button" class="video-facade" id="video-facade" aria-label="動画を再生する：【ガンプラ在庫速報】 桜木町駅周辺 トイザらス 2026年11月21日 再販情報 午後0時30分 販売状況 ガンプラ">
-        <img src="https://i.ytimg.com/vi/LbTyjp92hCY/hqdefault.jpg" alt="【ガンプラ在庫速報】 桜木町駅周辺 トイザらス 2026年11月21日 再販情報 午後0時30分 販売状況 ガンプラのサムネイル" width="480" height="360" loading="lazy" />
+      <button type="button" class="video-facade" id="video-facade" aria-label="動画を再生する：【ガンプラ在庫速報】 桜木町駅周辺 トイザらス みなとみらい店 2026年12月4日 再販情報 午後6時30分 販売状況 ガンプラ">
+        <img src="https://i.ytimg.com/vi/WD_yIsM3EhI/hqdefault.jpg" alt="【ガンプラ在庫速報】 桜木町駅周辺 トイザらス みなとみらい店 2026年12月4日 再販情報 午後6時30分 販売状況 ガンプラのサムネイル" width="480" height="360" loading="lazy" />
         <span class="video-play" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></span>
       </button>
       <div class="video-meta">
-        <p class="video-title">【ガンプラ在庫速報】 桜木町駅周辺 トイザらス 2026年11月21日 再販情報 午後0時30分 販売状況 ガンプラ</p>
-        <p class="video-date">公開日：2026年11月21日</p>
+        <p class="video-title">【ガンプラ在庫速報】 桜木町駅周辺 トイザらス みなとみらい店 2026年12月4日 再販情報 午後6時30分 販売状況 ガンプラ</p>
+        <p class="video-date">公開日：2026年12月4日</p>
       </div>
     </div>
+  </section>
+
+  <section id="patrol-report" class="patrol">
+    <h2>桜木町 巡回レポート</h2>
+    <div class="patrol-meta">
+      <span class="badge red">最終巡回：2026年12月4日（金）夜</span>
+      <span class="badge">3店舗を実際に巡回</span>
+      <span class="badge">価格は値札確認済みのみ掲載</span>
+    </div>
+    <p class="patrol-intro">桜木町・みなとみらいエリアは、観光のついでにガンプラを探せる立地で、横浜ワールドポーターズの2店と MARK IS みなとみらいのトイザらスを徒歩で回れます。2026年12月4日（金）夜は、<b>トイザらス 横浜ワールドポーターズ店</b>、同じ建物2Fの BANDAI HOBBY SHOP、最後にトイザらス・ベビーザらス みなとみらい店の3店舗をこの順に巡回しました。12月7日出荷の再販を控えた週末の夜で、トイザらスではクリスマスセールも開催中でした。この日の見どころは大きく3つです。</p>
+
+    <div class="hl-grid">
+      <article class="hl-card">
+        <img src="assets/patrol-20261204-strikefreedom.jpg" alt="トイザらス・ベビーザらス みなとみらい店の棚に並ぶMG ストライクフリーダムガンダムの箱" width="800" height="1067" loading="lazy" />
+        <div class="hl-body">
+          <span class="hl-badge">見どころ 1</span>
+          <h3>みなとみらい店にPG UNLEASHED νガンダム用LEDユニット</h3>
+          <p>トイザらス・ベビーザらス みなとみらい店では、PG UNLEASHED νガンダム用LEDユニットがチケットカード方式（カードをレジカウンターへ持っていく形）で販売されていました。電池は別売です。SEED系・UC系の棚も充実していて、MGストライクフリーダムガンダム（写真）やクスィーガンダム、MGシャア専用ザクIIなどが並んでいました。12月7日出荷の再販分に入るHGレジェンドガンダムも店頭にありました。</p>
+          <p class="hl-price">税込15,400円<small>PG UNLEASHED νガンダム用 LEDユニット（チケットカード方式・電池別売）／HGレイダーガンダム 税込2,099円</small></p>
+        </div>
+      </article>
+      <article class="hl-card">
+        <div class="hl-visual" aria-hidden="true">
+          <span class="small">BANDAI HOBBY SHOP</span>
+          <span class="big">EXPO2025<br>グラスフェザー装備</span>
+          <span class="small">横浜ワールドポーターズ 2F</span>
+        </div>
+        <div class="hl-body">
+          <span class="hl-badge">見どころ 2</span>
+          <h3>BANDAI HOBBY SHOPの万博ガンダムコーナー</h3>
+          <p>横浜ワールドポーターズ2Fの BANDAI HOBBY SHOP には、大阪・関西万博の実物大ガンダム像を再現した EXPO2025 RX-78F00/E ガンダム グラスフェザー装備のコーナーがありました。エントリーグレードの RX-78F00/E も並んでいて、万博ガンダム関連をまとめて確認できます。HGUC ZZガンダムや HGUC ヴィクトリーガンダム、ガンプラくんDXセットなども在庫がありました。</p>
+          <p class="hl-price">税込3,960円<small>EXPO2025 RX-78F00/E ガンダム グラスフェザー装備／EG RX-78F00/E 税込1,320円</small></p>
+        </div>
+      </article>
+      <article class="hl-card">
+        <img src="assets/patrol-20261204-charzaku.jpg" alt="トイザらス・ベビーザらス みなとみらい店の棚に並ぶHG 1/144 シャア専用ザクII（MS-06S）の箱。下段にはMGの箱が並ぶ" width="800" height="1067" loading="lazy" />
+        <div class="hl-body">
+          <span class="hl-badge">見どころ 3</span>
+          <h3>トイザらス2店はクリスマスセール開催中</h3>
+          <p>トイザらス 横浜ワールドポーターズ店ではクリスマスセールの表示があり、RGユニコーンガンダムの揃いや閃光のハサウェイ系（クスィーガンダム・アリゼウス）、SEED系の棚（ストライクフリーダムガンダム・レジェンドガンダム）を確認しました。値札を照合できたHGは3,299円以下で、定番キットをそろえるのに向いた価格帯でした。写真はみなとみらい店の棚のHGシャア専用ザクIIです。</p>
+          <p class="hl-price">税込3,299円<small>HGサザビー（ワールドポーターズ店）／HGシャア専用ザクII 税込1,759円（同店）</small></p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub">店舗ごとの様子（2026年12月4日夜）</h3>
+    <div class="pr-grid">
+      <article class="pr-card">
+        <div class="pr-head"><span class="num">2</span><h4>トイザらス 横浜ワールドポーターズ店</h4></div>
+        <p>巡回の1店目。クリスマスセール開催中で、RGユニコーンガンダムの揃い、クスィーガンダム・アリゼウスなどの閃光のハサウェイ系、エントリーグレード、SEED系の棚を確認しました。完売シールは見当たりませんでした。価格は各箱自身の値札シールを照合できたものだけを掲載しています。</p>
+        <ul class="pr-prices">
+          <li><span>HGサザビー</span><span class="yen"><small>税込</small> 3,299円</span></li>
+          <li><span>HGUCユニコーンガンダム（デストロイモード）</span><span class="yen"><small>税込</small> 2,199円</span></li>
+          <li><span>HGゼータガンダム</span><span class="yen"><small>税込</small> 2,199円</span></li>
+          <li><span>HGシャア専用ザクII</span><span class="yen"><small>税込</small> 1,759円</span></li>
+        </ul>
+      </article>
+      <article class="pr-card">
+        <div class="pr-head"><span class="num">3</span><h4>BANDAI HOBBY SHOP</h4></div>
+        <p>巡回の2店目で、トイザらスと同じ横浜ワールドポーターズ2Fです。入口のランナー型フォトスポットから店内へ入り、ZZガンダム・バーニングガンダム・ウイングガンダムゼロの棚、ガンプラくんDXとエントリーグレードの棚、奥のEXPO2025グラスフェザー装備コーナーまで確認しました。完売シールや購入制限の札は見当たりませんでした。</p>
+        <ul class="pr-prices">
+          <li><span>EXPO2025 RX-78F00/E ガンダム グラスフェザー装備</span><span class="yen"><small>税込</small> 3,960円</span></li>
+          <li><span>HGUC ZZガンダム</span><span class="yen"><small>税込</small> 2,750円</span></li>
+          <li><span>HGUCヴィクトリーガンダム</span><span class="yen"><small>税込</small> 1,540円</span></li>
+          <li><span>EG RX-78F00/E ガンダム</span><span class="yen"><small>税込</small> 1,320円</span></li>
+          <li><span>シャアザクくん・ザクプラくんDXセット</span><span class="yen"><small>税込</small> 各1,100円</span></li>
+        </ul>
+      </article>
+      <article class="pr-card" style="grid-column:1/-1">
+        <div class="pr-head"><span class="num">1</span><h4>トイザらス・ベビーザらス みなとみらい店</h4></div>
+        <p>巡回の3店目で、MARK IS みなとみらい3Fの大型店です。MGエールストライクガンダムやPG UNLEASHED νガンダム用LEDユニット（チケットカード方式）の棚、レジェンドガンダム・マイティーストライクフリーダムガンダム・ソードインパルスガンダムのSEED棚、νガンダム・メッサー・クスィーガンダム・グフなどが並ぶUC系の棚を確認しました。完売シールや購入制限の札は見当たりませんでした。価格は値札と箱を照合できた2点だけを掲載しています。</p>
+        <ul class="pr-prices">
+          <li><span>PG UNLEASHED νガンダム用 LEDユニット（チケットカード方式・電池別売）</span><span class="yen"><small>税込</small> 15,400円</span></li>
+          <li><span>HGレイダーガンダム</span><span class="yen"><small>税込</small> 2,099円</span></li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 class="sub">おすすめの回り方</h3>
+    <ol class="route-flow">
+      <li><span class="stop"><b>2</b>トイザらス ワールドポーターズ店</span><span class="arrow" aria-hidden="true">→</span></li>
+      <li><span class="stop"><b>3</b>BANDAI HOBBY SHOP</span><span class="arrow" aria-hidden="true">→</span></li>
+      <li><span class="stop"><b>1</b>トイザらス みなとみらい店</span></li>
+    </ol>
+    <p class="route-note">JR桜木町駅から「汽車道」を渡って横浜ワールドポーターズへ行き、同じ2Fのトイザらスと BANDAI HOBBY SHOP を続けて回ってから、MARK IS みなとみらいのトイザらスへ回るのがこの日の巡回順です。番号は下の店舗カードの番号と対応しています。みなとみらい店は月〜木20:00閉店と早めなので、平日の夕方から回る日は MARK IS を先にするのが安全です。時間があれば、伊勢佐木モールの BOOKOFF PLUS（22:00閉店）まで足を延ばすコースも組めます。</p>
+
+    <div class="patrol-video">
+      <p><b>動画で見る</b><br>この日の巡回の様子は、YouTube「ガンプラ4コマ漫画」の在庫速報で公開しています。</p>
+      <a class="ch-btn" href="https://youtu.be/WD_yIsM3EhI" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>在庫速報を見る</a>
+    </div>
+    <p class="patrol-note">※価格・在庫は2026年12月4日夜の店頭表示です。その後、売り切れや価格変更の場合があります。電話での在庫確認は店舗の負担になるため、ご遠慮ください。</p>
   </section>
 
   <section id="stores">
@@ -762,8 +895,8 @@
   if(facade){
     facade.addEventListener('click', function(){
       var iframe = document.createElement('iframe');
-      iframe.src = 'https://www.youtube-nocookie.com/embed/LbTyjp92hCY?autoplay=1';
-      iframe.title = '【ガンプラ在庫速報】 桜木町駅周辺 トイザらス 2026年11月21日 再販情報 午後0時30分 販売状況 ガンプラ';
+      iframe.src = 'https://www.youtube-nocookie.com/embed/WD_yIsM3EhI?autoplay=1';
+      iframe.title = '【ガンプラ在庫速報】 桜木町駅周辺 トイザらス みなとみらい店 2026年12月4日 再販情報 午後6時30分 販売状況 ガンプラ';
       iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
       iframe.setAttribute('allowfullscreen', '');
       iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');

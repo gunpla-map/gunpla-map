@@ -293,6 +293,49 @@ footer a{word-break:break-all}
 @media (prefers-color-scheme: dark){.area-nav a.current{background:#2b4a73;border-color:#2b4a73}}
 .area-nav a .here{font-size:11px;font-weight:700;opacity:.85}
 
+ /* Patrol report (from akihabara) */
+  /* Patrol report */
+  .patrol-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .patrol-intro{color:var(--muted);margin:0 0 20px;font-size:15px;max-width:860px}
+  .patrol-intro b{color:var(--ink)}
+  .hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 26px}
+  @media(max-width:860px){.hl-grid{grid-template-columns:1fr}}
+  .hl-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .hl-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .hl-visual{aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:18px}
+  @media (prefers-color-scheme: dark){.hl-visual{background:linear-gradient(135deg,#1d2c44,#2b4a73)}}
+  .hl-visual .big{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:23px;line-height:1.35}
+  .hl-visual .small{font-size:12.5px;font-weight:700;color:#bcd2ec;letter-spacing:.05em}
+  .hl-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .hl-badge{align-self:flex-start;background:var(--accent);color:#fff;font-size:11.5px;font-weight:900;letter-spacing:.05em;padding:3px 10px;border-radius:999px}
+  .hl-body h3{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:17.5px;line-height:1.45}
+  .hl-body p{margin:0;font-size:13.5px;color:var(--muted)}
+  .hl-price{margin-top:auto;padding-top:8px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:20px;color:var(--accent);line-height:1.3}
+  .hl-price small{display:block;font-size:12px;color:var(--muted);font-weight:700}
+  .patrol h3.sub{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:19px;margin:26px 0 14px;display:flex;align-items:center;gap:9px}
+  .patrol h3.sub::before{content:"";width:5px;height:21px;background:var(--gold);border-radius:99px;flex:none}
+  .pr-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:820px){.pr-grid{grid-template-columns:1fr}}
+  .pr-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+  .pr-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .pr-head .num{margin-top:0}
+  .pr-head h4{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16.5px;line-height:1.4}
+  .pr-card>p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+  .pr-prices{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .pr-prices li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--surface2);border-radius:10px;padding:7px 12px;font-size:13.5px}
+  .pr-prices .yen{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16px;color:var(--accent);white-space:nowrap}
+  .pr-prices .yen small{font-size:11px;color:var(--muted);font-weight:700}
+  .route-flow{list-style:none;margin:0;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .route-flow li{display:inline-flex;align-items:center;gap:8px}
+  .route-flow .stop{background:var(--chip);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700}
+  .route-flow .stop b{color:var(--accent);margin-right:6px;font-family:"Zen Kaku Gothic New",sans-serif}
+  .route-flow .arrow{color:var(--gold);font-weight:900}
+  .route-note{margin:12px 2px 0;font-size:14px;color:var(--muted)}
+  .patrol-video{margin-top:22px;background:var(--navy);border-radius:var(--radius);padding:20px 22px;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;box-shadow:var(--shadow)}
+  @media (prefers-color-scheme: dark){.patrol-video{background:#1d2c44}}
+  .patrol-video p{margin:0;font-size:14.5px;color:#e6eef8}
+  .patrol-video p b{color:#fff}
+  .patrol-note{margin:14px 2px 0;font-size:12.5px;color:var(--muted)}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7HVFEWCXK"></script>
 <script>
@@ -329,7 +372,7 @@ footer a{word-break:break-all}
 <div class="stat"><b>徒歩2〜15分</b><span>駅からの距離</span></div>
 <div class="stat"><b>約42分</b><span>5店を巡る徒歩合計</span></div>
 </div>
-<p class="last-updated">最終更新日：2026年11月25日</p>
+<p class="last-updated">最終更新日：2026年12月12日</p>
 <figure class="hero-photo">
 <img src="assets/station-utsunomiya.jpg" alt="「JR 宇都宮駅 UTSUNOMIYA STATION」の看板があるJR宇都宮駅の駅舎と駅前広場" width="800" height="225" />
 </figure>
@@ -339,15 +382,126 @@ footer a{word-break:break-all}
 <h2>最新の【ガンプラ在庫速報】｜宇都宮</h2>
 <p class="sec-lead">このエリアを実際に巡った最新の在庫速報動画です。サムネイルを押すと再生が始まります。</p>
 <div class="video-card">
-<button type="button" class="video-facade" id="video-facade" aria-label="動画を再生する：【ガンプラ在庫速報】 宇都宮駅周辺 コジマ ビックカメラ 2026年10月11日 再販情報 午後7時00分 販売状況 ガンプラ">
-<img src="https://i.ytimg.com/vi/JYEXCw4zWro/hqdefault.jpg" alt="【ガンプラ在庫速報】 宇都宮駅周辺 コジマ ビックカメラ 2026年10月11日 再販情報 午後7時00分 販売状況 ガンプラ のサムネイル" width="480" height="360" loading="lazy" />
+<button type="button" class="video-facade" id="video-facade" aria-label="動画を再生する：【ガンプラ在庫速報】 宇都宮駅周辺 ヨドバシカメラ 2026年12月9日 再販情報 午後3時30分 販売状況 ガンプラ">
+<img src="https://i.ytimg.com/vi/0F1146P_OVc/hqdefault.jpg" alt="【ガンプラ在庫速報】 宇都宮駅周辺 ヨドバシカメラ 2026年12月9日 再販情報 午後3時30分 販売状況 ガンプラ のサムネイル" width="480" height="360" loading="lazy" />
 <span class="video-play" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></span>
 </button>
 <div class="video-meta">
-<p class="video-title">【ガンプラ在庫速報】 宇都宮駅周辺 コジマ ビックカメラ 2026年10月11日 再販情報 午後7時00分 販売状況 ガンプラ</p>
-<p class="video-date">公開日：2026年10月11日 ・ YouTube「ガンプラ4コマ漫画」</p>
+<p class="video-title">【ガンプラ在庫速報】 宇都宮駅周辺 ヨドバシカメラ 2026年12月9日 再販情報 午後3時30分 販売状況 ガンプラ</p>
+<p class="video-date">公開日：2026年12月9日 ・ YouTube「ガンプラ4コマ漫画」</p>
 </div>
 </div>
+</section>
+
+
+<section id="patrol-report" class="patrol">
+<h2>宇都宮 巡回レポート</h2>
+<div class="patrol-meta">
+<span class="badge red">最終巡回：2026年12月9日（水）午後3時30分</span>
+<span class="badge">5店舗を実際に巡回</span>
+<span class="badge">価格は値札確認済みのみ掲載</span>
+</div>
+<p class="patrol-intro">宇都宮駅周辺は、量販店の平台の山積みと、中古・専門店の掘り出し物を一度に比べられるエリアです。2026年12月9日（水）午後3時30分は、<b>トレジャーファクトリートナリエ宇都宮店</b>を起点に、ヨドバシカメラ マルチメディア宇都宮、イエローサブマリン 宇都宮店、まんだらけ 宇都宮店、コジマ×ビックカメラ 宇都宮テラス店の5店舗をこの順に巡回しました。この日の見どころは大きく3つです。</p>
+
+<div class="hl-grid">
+<article class="hl-card">
+<div class="hl-visual" aria-hidden="true">
+<span class="small">YODOBASHI CAMERA UTSUNOMIYA</span>
+<span class="big">平台の山積み<br>HG・RG・EG</span>
+<span class="small">同一商品お一人様1点まで</span>
+</div>
+<div class="hl-body">
+<span class="hl-badge">見どころ 1</span>
+<h3>ヨドバシカメラの平台の山積み</h3>
+<p>HGサザビー、HG νガンダム、HGフリーダムガンダムなど、平台に山積みされたキットが目立ちました。購入制限の掲示があり、同一商品はお一人様1点まで、ポイントカードの提示が必要です。確認した範囲で完売シールはありませんでした。</p>
+<p class="hl-price">税込749円〜<small>EGウイングガンダム／HG νガンダム 税込2,970円／HGサザビー 税込3,120円</small></p>
+</div>
+</article>
+<article class="hl-card">
+<img src="assets/patrol-20261209-yellowsub.jpg" alt="イエローサブマリン宇都宮店のX'mas Sale札。RGゼータガンダム特価2,500円" width="800" height="600" loading="lazy" />
+<div class="hl-body">
+<span class="hl-badge">見どころ 2</span>
+<h3>イエローサブマリンのX'mas Sale</h3>
+<p>クリスマス特価の札が並んでいました。お一人様1点限り・即時お会計のお願いの表示がありました。</p>
+<p class="hl-price">税込2,500円<small>RGゼータガンダム（定価3,630円）／HGマイティーストライクフリーダムガンダム 税込1,800円／HGグレイズアイン 税込1,000円</small></p>
+</div>
+</article>
+<article class="hl-card">
+<img src="assets/patrol-20261209-kojima.jpg" alt="コジマ×ビックカメラ宇都宮テラス店のHGサザビー、シナンジュなどの山積みと、お一人様5個までの購入制限の札" width="800" height="600" loading="lazy" />
+<div class="hl-body">
+<span class="hl-badge">見どころ 3</span>
+<h3>コジマ×ビックカメラのHGの山</h3>
+<p>HGサザビー、HGシナンジュ、HGシナンジュ・スタイン（ナラティブVer.）、HG νガンダムなどが山積みされていました。店内の別の棚ではRGユニコーンガンダムやSEED系のキットも確認できました。</p>
+<p class="hl-price">お一人様5個まで<small>同一商品は1個まで（購入制限の札）</small></p>
+</div>
+</article>
+</div>
+
+<h3 class="sub">店舗ごとの様子（2026年12月9日午後3時30分）</h3>
+<div class="pr-grid">
+<article class="pr-card">
+<div class="pr-head"><span class="num">1</span><h4>トレジャーファクトリートナリエ宇都宮店</h4></div>
+<p>リサイクルショップのため、価格はすべて中古価格です。ガラスショーケースには限定品や大型トイが並び、組み立て済みキットの袋詰めコーナーもありました。</p>
+<ul class="pr-prices">
+<li><span>HGUCユニコーンガンダム3号機 フェネクス Ver.GFT（未使用品・中古）</span><span class="yen"><small>税込</small> 3,300円</span></li>
+<li><span>GFFMCウイングガンダム スノーホワイトプレリュード（未開封品・中古）</span><span class="yen"><small>税込</small> 52,800円</span></li>
+<li><span>メガファイターシリーズ RX-78 GUNDAM（中古）</span><span class="yen"><small>税込</small> 121,000円</span></li>
+</ul>
+</article>
+<article class="pr-card">
+<div class="pr-head"><span class="num">2</span><h4>ヨドバシカメラ マルチメディア宇都宮</h4></div>
+<p>平台の山積みと通常棚の両方でHG・RG・EGを確認しました。同一商品お一人様1点まで、ポイントカードの提示が必要という購入制限の掲示がありました。</p>
+<ul class="pr-prices">
+<li><span>HGサザビー</span><span class="yen"><small>税込</small> 3,120円</span></li>
+<li><span>HG νガンダム</span><span class="yen"><small>税込</small> 2,970円</span></li>
+<li><span>RGユニコーンガンダム</span><span class="yen"><small>税込</small> 4,510円</span></li>
+<li><span>EGウイングガンダム</span><span class="yen"><small>税込</small> 749円</span></li>
+</ul>
+</article>
+<article class="pr-card">
+<div class="pr-head"><span class="num">3</span><h4>イエローサブマリン 宇都宮店</h4></div>
+<p>X'mas Saleの特価札が目立ちました。お一人様1点限り・即時お会計のお願いの表示がありました。</p>
+<ul class="pr-prices">
+<li><span>RGゼータガンダム（X'mas Sale）</span><span class="yen"><small>税込</small> 2,500円</span></li>
+<li><span>HGマイティーストライクフリーダムガンダム（X'mas Sale）</span><span class="yen"><small>税込</small> 1,800円</span></li>
+<li><span>HGグレイズアイン（X'mas Sale）</span><span class="yen"><small>税込</small> 1,000円</span></li>
+<li><span>MGシェンロンガンダムEW（X'mas Sale）</span><span class="yen"><small>税込</small> 3,000円</span></li>
+</ul>
+</article>
+<article class="pr-card">
+<div class="pr-head"><span class="num">4</span><h4>まんだらけ 宇都宮店</h4></div>
+<p>中古ガンプラの棚にHG・RG・MGの箱が密集して積まれていました。価格は中古価格で、値札と商品の対応を確定できたものだけを掲載しています。</p>
+<ul class="pr-prices">
+<li><span>MGシャア専用ザクII コーティングバージョン（中古・パッケージ傷みあり）</span><span class="yen"><small>税込</small> 8,580円</span></li>
+</ul>
+</article>
+<article class="pr-card">
+<div class="pr-head"><span class="num">5</span><h4>コジマ×ビックカメラ 宇都宮テラス店</h4></div>
+<p>HGの山積みに加え、SEED系の棚やエントリーグレード・コーナーも確認しました。購入制限はお一人様5個まで、同一商品は1個までです。</p>
+<ul class="pr-prices">
+<li><span>RGユニコーンガンダム</span><span class="yen"><small>税込</small> 4,510円</span></li>
+<li><span>HGフリーダムガンダム</span><span class="yen"><small>税込</small> 2,200円</span></li>
+<li><span>HGデスティニーガンダム</span><span class="yen"><small>税込</small> 2,640円</span></li>
+<li><span>EG νガンダム</span><span class="yen"><small>税込</small> 1,100円</span></li>
+</ul>
+</article>
+</div>
+
+<h3 class="sub">おすすめの回り方</h3>
+<ol class="route-flow">
+<li><span class="stop"><b>1</b>トレジャーファクトリー</span><span class="arrow" aria-hidden="true">→</span></li>
+<li><span class="stop"><b>2</b>ヨドバシカメラ</span><span class="arrow" aria-hidden="true">→</span></li>
+<li><span class="stop"><b>3</b>イエローサブマリン</span><span class="arrow" aria-hidden="true">→</span></li>
+<li><span class="stop"><b>4</b>まんだらけ</span><span class="arrow" aria-hidden="true">→</span></li>
+<li><span class="stop"><b>5</b>コジマ×ビックカメラ</span></li>
+</ol>
+<p class="route-note">中古の掘り出し物をトレジャーファクトリーで確認し、ヨドバシカメラの平台と通常棚で量販店の品揃えを見て、イエローサブマリンの特価、まんだらけの中古棚を回り、最後にコジマ×ビックカメラの山積みを確認する順番が、この日の巡回順です。特価品や中古品は在庫限りですので、気になる商品は早めの確認をおすすめします。</p>
+
+<div class="patrol-video">
+<p><b>動画で見る</b><br>この日の巡回の様子は、YouTube「ガンプラ4コマ漫画」の在庫速報で公開しています。</p>
+<a class="ch-btn" href="https://youtu.be/0F1146P_OVc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>在庫速報を見る</a>
+</div>
+<p class="patrol-note">※価格・在庫・購入制限は2026年12月9日午後3時30分頃の店頭表示です。その後、売り切れや価格変更の場合があります。電話での在庫確認は店舗の負担になるため、ご遠慮ください。</p>
 </section>
 
 <section id="stores">
@@ -660,14 +814,7 @@ footer a{word-break:break-all}
 </nav>
 </section>
 
-<section id="affiliate">
-<div class="ad-head">
-<h2>ネットでガンプラを探す</h2>
-<span class="ad-label">広告（楽天アフィリエイト）</span>
-</div>
-<div class="ad-widget">
-</div>
-</section>
+
 
 <footer>
 <p><strong>ご注意：</strong>情報は2026年11月時点のものです。営業時間など最新情報は各店舗の公式サイトでご確認ください。ガンプラの在庫状況は店舗・時期によって異なります。</p>
@@ -681,7 +828,7 @@ footer a{word-break:break-all}
 </ul>
 <p style="margin-top:16px">掲載写真の出典：駅写真＝icotto（イコット）、チャンネルバナー・アイコン＝YouTubeチャンネル「ガンプラ4コマ漫画」</p>
 <p style="margin-top:10px"><a href="https://gunpla-map.github.io/gunpla-map/" target="_blank" rel="noopener"><strong>ガンプラ販売店マップ（駅別まとめ）トップページ</strong></a>から、川崎・桜木町・横浜・上野・秋葉原・新宿・渋谷・池袋・上大岡・錦糸町・宇都宮・大森・センター南の全13エリアもご覧いただけます。</p>
-<p style="margin-top:10px">最終更新日：2026年11月25日</p>
+<p style="margin-top:10px">最終更新日：2026年12月12日</p>
 <p style="margin-top:10px">JR宇都宮駅ガンプラ販売店マップ ・ 運営：<a href="https://www.youtube.com/channel/UCE-hWQY6LLGWty2geizhjGA?sub_confirmation=1" target="_blank" rel="noopener">YouTubeチャンネル「ガンプラ4コマ漫画」</a></p>
 <nav class="site-links" aria-label="サイト情報" style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px"><a href="https://gunpla-map.github.io/gunpla-map/about.html">運営者情報・このサイトについて</a><a href="https://gunpla-map.github.io/gunpla-map/privacy.html">プライバシーポリシー</a><a href="https://gunpla-map.github.io/gunpla-map/contact.html">お問い合わせ</a><a href="https://gunpla-map.github.io/gunpla-map/updates.html">更新履歴</a></nav>
 </footer>
@@ -697,8 +844,8 @@ if(videoThumb){
 videoThumb.addEventListener('click', function(){
 var iframe = document.createElement('iframe');
 iframe.className = 'video-frame';
-iframe.src = 'https://www.youtube-nocookie.com/embed/JYEXCw4zWro?autoplay=1';
-iframe.title = '【ガンプラ在庫速報】 宇都宮駅周辺 コジマ ビックカメラ 2026年10月11日 再販情報 午後7時00分 販売状況 ガンプラ';
+iframe.src = 'https://www.youtube-nocookie.com/embed/0F1146P_OVc?autoplay=1';
+iframe.title = '【ガンプラ在庫速報】 宇都宮駅周辺 ヨドバシカメラ 2026年12月9日 再販情報 午後3時30分 販売状況 ガンプラ';
 iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
 iframe.setAttribute('allowfullscreen', '');
 iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
