@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gunpla-map.github.io/gunpla-map/sitemap.xml
+Sitemap: https://gunplamap.com/sitemap.xml
