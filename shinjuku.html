@@ -325,6 +325,22 @@
   footer{margin-top:44px;border-top:1px solid var(--line);padding-top:20px;font-size:13px;color:var(--muted)}
   footer ul{margin:8px 0 0;padding-left:18px}
   footer a{word-break:break-all}
+
+  .patrol-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .patrol-intro{color:var(--muted);margin:0 0 20px;font-size:15px;max-width:860px}
+  .patrol-intro b{color:var(--ink)}
+  .hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 26px}
+  @media(max-width:860px){.hl-grid{grid-template-columns:1fr}}
+  .hl-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .hl-visual{aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:18px}
+  .hl-visual .big{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:23px;line-height:1.35}
+  .hl-visual .small{font-size:12.5px;font-weight:700;color:#bcd2ec;letter-spacing:.05em}
+  .hl-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .hl-badge{align-self:flex-start;background:var(--accent);color:#fff;font-size:11.5px;font-weight:900;letter-spacing:.05em;padding:3px 10px;border-radius:999px}
+  .hl-body h3{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:17.5px;line-height:1.45}
+  .hl-body p{margin:0;font-size:13.5px;color:var(--muted)}
+  .hl-price{margin-top:auto;padding-top:8px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:20px;color:var(--accent);line-height:1.3}
+  .hl-price small{display:block;font-size:12px;color:var(--muted);font-weight:700}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7HVFEWCXK"></script>
 <script>
@@ -361,7 +377,7 @@
       <div class="stat"><b>徒歩1〜5分</b><span>駅からの距離</span></div>
       <div class="stat"><b>約30分</b><span>6店を巡る徒歩合計</span></div>
     </div>
-    <p class="last-updated">最終更新日：2026年12月12日</p>
+    <p class="last-updated">最終更新日：2026年12月20日</p>
     <figure class="hero-photo">
       <img src="assets/station-shinjuku.jpg" alt="大きな緑色の「JR 新宿駅」の看板がある新宿駅の駅舎" width="800" height="225" />
     </figure>
@@ -371,15 +387,35 @@
     <h2 id="latest-video-title">最新の【ガンプラ在庫速報】｜新宿エリア</h2>
     <p class="sec-lead">このエリアの最新の【ガンプラ在庫速報】です。サムネイルを押すと、その場で動画が再生されます。</p>
     <div class="video-card">
-      <button type="button" class="yt-lite" data-yt-lite data-videoid="9AkWhnVKs5Y" aria-label="【ガンプラ在庫速報】 新宿駅周辺 ヨドバシカメラ 2026年11月28日 再販情報 午後7時30分 販売状況 ガンプラ">
-        <img src="https://i.ytimg.com/vi/9AkWhnVKs5Y/hqdefault.jpg" alt="【ガンプラ在庫速報】 新宿駅周辺 ヨドバシカメラ 2026年11月28日 再販情報 午後7時30分 販売状況 ガンプラのサムネイル" width="480" height="360" loading="lazy" />
+      <button type="button" class="yt-lite" data-yt-lite data-videoid="_8e0xiuMU-4" aria-label="【ガンプラ在庫速報】 ヨドバシ西口にνガンダム山積み！ 新宿駅周辺 ヨドバシカメラ 2026年12月20日 再販情報 午後3時30分 販売状況 ガンプラ 7店舗巡回">
+        <img src="https://i.ytimg.com/vi/_8e0xiuMU-4/hqdefault.jpg" alt="【ガンプラ在庫速報】 ヨドバシ西口にνガンダム山積み！ 新宿駅周辺 ヨドバシカメラ 2026年12月20日 再販情報 午後3時30分 販売状況 ガンプラ 7店舗巡回のサムネイル" width="480" height="360" loading="lazy" />
         <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
       </button>
       <div class="video-meta">
-        <h3>【ガンプラ在庫速報】 新宿駅周辺 ヨドバシカメラ 2026年11月28日 再販情報 午後7時30分 販売状況 ガンプラ</h3>
-        <p>公開日：2026年11月28日</p>
+        <h3>【ガンプラ在庫速報】 ヨドバシ西口にνガンダム山積み！ 新宿駅周辺 ヨドバシカメラ 2026年12月20日 再販情報 午後3時30分 販売状況 ガンプラ 7店舗巡回</h3>
+        <p>公開日：2026年12月20日</p>
       </div>
     </div>
+  </section>
+
+
+  <section id="patrol-report" class="patrol">
+    <h2>新宿 巡回レポート</h2>
+    <div class="patrol-meta">
+      <span class="badge red">最終巡回：2026年12月20日（日）午後</span>
+      <span class="badge">7店舗を実際に巡回</span>
+      <span class="badge">価格は値札確認済みのみ掲載</span>
+    </div>
+    <p class="patrol-intro">2026年12月20日（日）午後、ビックカメラ新宿東口店、ヨドバシカメラマルチメディア新宿東口別館、ヤマダデンキLABI新宿西口館、BOOKOFF PLUS新宿西口、イエローサブマリン新宿店、ヨドバシカメラ新宿西口本店、ビックカメラ新宿西口店の7店舗をこの順に巡回しました。東口2店と西口5店を回る巡回です。</p>
+    <div class="hl-grid">
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">YODOBASHI SHINJUKU WEST</span><span class="big">νガンダム<br>山積み</span><span class="small">購入制限の札あり</span></div>
+        <div class="hl-body"><span class="hl-badge">見どころ 1</span><h3>ヨドバシ西口本店の山積み</h3><p>νガンダムの山積みと、ポイントカードをお持ちのお客様に限りお一人様各種1点・合計3種までの購入制限の札を確認しました。</p></div></article>
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">BIC CAMERA EAST</span><span class="big">HGムラサメ改<br>確認</span><span class="small">先行量産型</span></div>
+        <div class="hl-body"><span class="hl-badge">見どころ 2</span><h3>ビックカメラ東口でムラサメ改</h3><p>HGムラサメ改（先行量産型）の棚を確認しました。</p><p class="hl-price">税込2,970円<small>HGムラサメ改（先行量産型）／10%ポイント表示</small></p></div></article>
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">YELLOW SUBMARINE</span><span class="big">特価札<br>あり</span><span class="small">セール表示を確認</span></div>
+        <div class="hl-body"><span class="hl-badge">見どころ 3</span><h3>イエローサブマリンの特価</h3><p>HGダブルオークアンタとHGイモータルジャスティスガンダムの特価表示を確認しました。</p><p class="hl-price">1,200円<small>HGダブルオークアンタ特価（定価2,090円）／HGイモータルジャスティスガンダム特価1,900円（定価2,640円）</small></p></div></article>
+    </div>
+    <p>巡回の様子は最新の在庫速報動画でご覧いただけます。在庫は日々変わるため、目当てのキットがあるかは来店前にご確認ください。</p>
   </section>
 
   <section id="stores">
@@ -733,7 +769,7 @@
   
 
   <footer>
-    <p class="updated-line">最終更新日：2026年12月12日</p>
+    <p class="updated-line">最終更新日：2026年12月20日</p>
     <p><strong>ご注意：</strong>情報は2026年11月時点のものです。営業時間など最新情報は各店舗の公式サイトでご確認ください。ガンプラの在庫状況は店舗・時期によって異なります。</p>
     <p style="margin-top:14px"><strong>情報源（各店舗の公式ページほか）</strong></p>
     <ul>
