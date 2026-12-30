@@ -240,6 +240,48 @@ dd a{font-weight:700;text-decoration:none}
 footer{margin-top:44px;border-top:1px solid var(--line);padding-top:20px;font-size:13px;color:var(--muted)}
 footer ul{margin:8px 0 0;padding-left:18px}
 footer a{word-break:break-all}
+  /* Patrol report / FAQ parts (groupB 2026-12-30) */
+  .patrol-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .patrol-intro{color:var(--muted);margin:0 0 20px;font-size:15px;max-width:860px}
+  .patrol-intro b{color:var(--ink)}
+  .hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 26px}
+  @media(max-width:860px){.hl-grid{grid-template-columns:1fr}}
+  .hl-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .hl-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .hl-visual{aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:18px}
+  @media (prefers-color-scheme: dark){.hl-visual{background:linear-gradient(135deg,#1d2c44,#2b4a73)}}
+  .hl-visual .big{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:23px;line-height:1.35}
+  .hl-visual .small{font-size:12.5px;font-weight:700;color:#bcd2ec;letter-spacing:.05em}
+  .hl-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .hl-badge{align-self:flex-start;background:var(--accent);color:#fff;font-size:11.5px;font-weight:900;letter-spacing:.05em;padding:3px 10px;border-radius:999px}
+  .hl-body h3{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:17.5px;line-height:1.45}
+  .hl-body p{margin:0;font-size:13.5px;color:var(--muted)}
+  .hl-price{margin-top:auto;padding-top:8px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:20px;color:var(--accent);line-height:1.3}
+  .hl-price small{display:block;font-size:12px;color:var(--muted);font-weight:700}
+  .patrol h3.sub{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:19px;margin:26px 0 14px;display:flex;align-items:center;gap:9px}
+  .patrol h3.sub::before{content:"";width:5px;height:21px;background:var(--gold);border-radius:99px;flex:none}
+  .pr-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:820px){.pr-grid{grid-template-columns:1fr}}
+  .pr-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+  .pr-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .pr-head .num{margin-top:0}
+  .pr-head h4{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16.5px;line-height:1.4}
+  .pr-card>p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+  .pr-prices{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .pr-prices li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--surface2);border-radius:10px;padding:7px 12px;font-size:13.5px}
+  .pr-prices .yen{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16px;color:var(--accent);white-space:nowrap}
+  .pr-prices .yen small{font-size:11px;color:var(--muted);font-weight:700}
+  .route-flow{list-style:none;margin:0;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .route-flow li{display:inline-flex;align-items:center;gap:8px}
+  .route-flow .stop{background:var(--chip);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700}
+  .route-flow .stop b{color:var(--accent);margin-right:6px;font-family:"Zen Kaku Gothic New",sans-serif}
+  .route-flow .arrow{color:var(--gold);font-weight:900}
+  .route-note{margin:12px 2px 0;font-size:14px;color:var(--muted)}
+  .patrol-video{margin-top:22px;background:var(--navy);border-radius:var(--radius);padding:20px 22px;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;box-shadow:var(--shadow)}
+  @media (prefers-color-scheme: dark){.patrol-video{background:#1d2c44}}
+  .patrol-video p{margin:0;font-size:14.5px;color:#e6eef8}
+  .patrol-video p b{color:#fff}
+  .patrol-note{margin:14px 2px 0;font-size:12.5px;color:var(--muted)}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7HVFEWCXK"></script>
 <script>
@@ -283,7 +325,7 @@ footer a{word-break:break-all}
 </header>
 
 <section id="latest-video">
-    <h2>上大岡エリアの最新の在庫速報動画</h2>
+    <h2>最新の【ガンプラ在庫速報】｜上大岡エリア</h2>
     <p class="sec-lead">このエリアの掲載店を実際に巡った、最新の【ガンプラ在庫速報】です。サムネイルを押すと動画が再生されます。</p>
     <div class="video-card">
       <button type="button" class="video-facade" data-embed="https://www.youtube-nocookie.com/embed/rePkTWMs2I8?autoplay=1" aria-label="動画を再生する：【ガンプラ在庫速報】 上大岡駅周辺 ヨドバシカメラ 2026年11月4日 再販情報 午後7時00分 販売状況 ガンプラ">
@@ -295,6 +337,27 @@ footer a{word-break:break-all}
         <p class="video-date">公開日：2026年11月4日 ・ <a href="https://www.youtube.com/watch?v=rePkTWMs2I8" target="_blank" rel="noopener">YouTubeで開く</a></p>
       </div>
     </div>
+  </section>
+
+  <section id="patrol-report" class="patrol">
+    <h2>上大岡 巡回レポート</h2>
+    <div class="patrol-meta"><span class="badge red">最終巡回：2026年11月4日</span><span class="badge">掲載2店舗</span><span class="badge">価格は値札確認済みのみ掲載</span></div>
+    <p class="patrol-intro">2026年11月4日の在庫速報は、京急上大岡駅直結のヨドバシカメラ マルチメディア京急上大岡が主役でした。上大岡は駅前に家電量販店2店が並ぶ、シリーズ随一のコンパクトなエリアです。見どころは大きく3つです。</p>
+    <div class="hl-grid">
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">YODOBASHI KAMIOOKA</span><span class="big">駅直結<br>8F玩具売場</span><span class="small">京急百貨店8F・9F</span></div><div class="hl-body"><span class="hl-badge">見どころ 1</span><h3>ヨドバシは駅直結で雨でも安心</h3><p>京急上大岡駅直結の京急百貨店（ウィング上大岡）8F・9Fに入る家電量販店です。ガンプラなどのプラモデルは8Fの玩具売場で取り扱います。駅直結なので、雨の日でも濡れずに寄れるのが強みです。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">LABI KAMIOOKA</span><span class="big">ミオカ内<br>5Fおもちゃ売場</span><span class="small">駅西口すぐ</span></div><div class="hl-body"><span class="hl-badge">見どころ 2</span><h3>LABI上大岡と見比べが基本</h3><p>上大岡駅西口を出てすぐの商業施設「ミオカ」に入るLABIで、ゲーム・おもちゃ売場は5Fにあります。ヨドバシカメラとは品揃えが違うこともあるので、発売日は2店見比べがおすすめです。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">2 STORES, 8 MINUTES</span><span class="big">移動約8分<br>2店とも10時開店</span><span class="small">10:00〜21:00で営業時間が同じ</span></div><div class="hl-body"><span class="hl-badge">見どころ 3</span><h3>短時間で回り切れるエリア</h3><p>2店とも10:00〜21:00で営業時間が揃っています。駅を挟んで目と鼻の先なので、移動は合計約8分。各店30分ずつ見ても1時間半かからず回り切れます。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+    </div>
+    <h3 class="sub">店舗ごとの様子（2026年11月4日）</h3>
+    <div class="pr-grid">
+      <article class="pr-card"><div class="pr-head"><span class="num">1</span><h4>ヨドバシカメラ マルチメディア京急上大岡</h4></div><p>京急上大岡駅直結の京急百貨店（ウィング上大岡）8F・9Fに入る家電量販店です。ガンプラは8Fの玩具売場でチェックします。10:00〜21:00営業（元日のみ休業）、Signature24対象店（LINEUP SIDE A・B）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">2</span><h4>ヤマダデンキ LABI上大岡</h4></div><p>上大岡駅西口を出てすぐの商業施設「ミオカ」に入るLABIです。ゲーム・おもちゃ売場は5Fにあります。ヨドバシカメラになかったキットがこちらで見つかることもあります。10:00〜21:00営業、Signature24対象店（LINEUP SIDE A・B）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+    </div>
+    <h3 class="sub">おすすめの回り方</h3>
+    <ol class="route-flow"><li><span class="stop"><b>1</b>ヨドバシカメラ京急上大岡</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>2</b>LABI上大岡</span></li></ol>
+    <p class="route-note">モデルコース（移動約8分）と同じ順番です。駅直結のヨドバシカメラから始めて、駅西口側のミオカに入るLABI上大岡へ回ります。売場フロアはヨドバシが8F、LABIが5Fです。どちらの店も入口からエレベーターでまっすぐ向かうのが最短です。</p>
+    <div class="patrol-video"><p><b>動画で見る</b><br>この日の巡回の様子は、YouTube「ガンプラ4コマ漫画」の在庫速報で公開しています。</p><a class="ch-btn" href="https://youtu.be/rePkTWMs2I8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>在庫速報を見る</a></div>
+    <p class="patrol-note">※在庫は2026年11月4日巡回時点の状況です。その後、売り切れの場合があります。値札で確認できた価格がないため、このレポートでは価格を掲載していません。</p>
   </section>
 
   <section id="stores">
@@ -467,6 +530,29 @@ footer a{word-break:break-all}
         </li>
       </ol>
       <div class="course-total">移動時間の合計：<b>約8分</b>（1分＋5分＋2分）／駅前に2店が集まった、シリーズ随一のコンパクトなコースです。各店30分ずつ見ても1時間半かからず回り切れます。</div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>上大岡でガンプラを買うときのよくある質問</h2>
+    <p class="sec-lead">2026年11月4日に実際に上大岡を巡回してきた立場から、よく聞かれる質問に答えます。</p>
+    <div class="tips">
+      <div class="tip">
+        <h3>上大岡でガンプラが買える店は、どの順番で回ればいいですか？</h3>
+        <p>このページでは2店を掲載しています。おすすめは、駅直結のヨドバシカメラ マルチメディア京急上大岡（8F玩具売場）→ヤマダデンキ LABI上大岡（ミオカ5Fおもちゃ売場）の順で、移動は合計約8分が目安です（滞在時間は除きます）。2店は駅を挟んで目と鼻の先なので、雨の日でも回りやすいエリアです。各店30分ずつ見ても1時間半かからず回り切れます。</p>
+      </div>
+      <div class="tip">
+        <h3>新品と中古、それぞれどこで探せばいいですか？</h3>
+        <p>このページに掲載している2店はどちらも新品の家電量販店で、中古専門店は掲載していません。新品はヨドバシカメラ（8F）とLABI上大岡（5F）の2店で見比べるのが基本形で、どちらもSignature24対象店（LINEUP SIDE A・B）です。中古や絶版キットを探す場合は、横浜駅周辺など他エリアの中古店と組み合わせるのがおすすめです。</p>
+      </div>
+      <div class="tip">
+        <h3>再販日・発売日はいつ、どの店から行くのがいいですか？</h3>
+        <p>2店とも10:00開店・21:00閉店で営業時間が揃っています。人気キットは入荷当日に売り切れることもあるので、開店に合わせて駅直結のヨドバシカメラから回り、そのままLABI上大岡へはしごするのがおすすめです。再販のタイミングは店舗ごとに異なるため、目当てのキットがあるかは来店前に電話で確認するのが確実です。</p>
+      </div>
+      <div class="tip">
+        <h3>中古ガンプラを探すならどこですか？</h3>
+        <p>上大岡駅周辺でこのページに掲載しているのは新品の量販店2店のみで、中古を扱う店は掲載していません。中古や絶版キットが目当ての場合は、他エリアの中古店を巡回ルートに組み込んでください。上大岡の2店は駅前で短時間に回れるので、他エリアへ移動する前後の立ち寄りにも向いています。</p>
+      </div>
     </div>
   </section>
 

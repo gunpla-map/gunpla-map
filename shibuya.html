@@ -309,6 +309,48 @@
   .area-nav a .here{font-size:11px;font-weight:700;opacity:.85;margin-left:6px}
   .area-nav a[aria-current="page"]{background:var(--navy);border-color:var(--navy);color:#fff}
   @media (prefers-color-scheme: dark){.area-nav a[aria-current="page"]{background:#2b4a73;border-color:#2b4a73}}
+  /* Patrol report / FAQ parts (groupB 2026-12-30) */
+  .patrol-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .patrol-intro{color:var(--muted);margin:0 0 20px;font-size:15px;max-width:860px}
+  .patrol-intro b{color:var(--ink)}
+  .hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 26px}
+  @media(max-width:860px){.hl-grid{grid-template-columns:1fr}}
+  .hl-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .hl-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .hl-visual{aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:18px}
+  @media (prefers-color-scheme: dark){.hl-visual{background:linear-gradient(135deg,#1d2c44,#2b4a73)}}
+  .hl-visual .big{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:23px;line-height:1.35}
+  .hl-visual .small{font-size:12.5px;font-weight:700;color:#bcd2ec;letter-spacing:.05em}
+  .hl-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .hl-badge{align-self:flex-start;background:var(--accent);color:#fff;font-size:11.5px;font-weight:900;letter-spacing:.05em;padding:3px 10px;border-radius:999px}
+  .hl-body h3{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:17.5px;line-height:1.45}
+  .hl-body p{margin:0;font-size:13.5px;color:var(--muted)}
+  .hl-price{margin-top:auto;padding-top:8px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:20px;color:var(--accent);line-height:1.3}
+  .hl-price small{display:block;font-size:12px;color:var(--muted);font-weight:700}
+  .patrol h3.sub{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:19px;margin:26px 0 14px;display:flex;align-items:center;gap:9px}
+  .patrol h3.sub::before{content:"";width:5px;height:21px;background:var(--gold);border-radius:99px;flex:none}
+  .pr-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:820px){.pr-grid{grid-template-columns:1fr}}
+  .pr-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+  .pr-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .pr-head .num{margin-top:0}
+  .pr-head h4{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16.5px;line-height:1.4}
+  .pr-card>p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+  .pr-prices{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .pr-prices li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--surface2);border-radius:10px;padding:7px 12px;font-size:13.5px}
+  .pr-prices .yen{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16px;color:var(--accent);white-space:nowrap}
+  .pr-prices .yen small{font-size:11px;color:var(--muted);font-weight:700}
+  .route-flow{list-style:none;margin:0;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .route-flow li{display:inline-flex;align-items:center;gap:8px}
+  .route-flow .stop{background:var(--chip);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700}
+  .route-flow .stop b{color:var(--accent);margin-right:6px;font-family:"Zen Kaku Gothic New",sans-serif}
+  .route-flow .arrow{color:var(--gold);font-weight:900}
+  .route-note{margin:12px 2px 0;font-size:14px;color:var(--muted)}
+  .patrol-video{margin-top:22px;background:var(--navy);border-radius:var(--radius);padding:20px 22px;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;box-shadow:var(--shadow)}
+  @media (prefers-color-scheme: dark){.patrol-video{background:#1d2c44}}
+  .patrol-video p{margin:0;font-size:14.5px;color:#e6eef8}
+  .patrol-video p b{color:#fff}
+  .patrol-note{margin:14px 2px 0;font-size:12.5px;color:var(--muted)}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7HVFEWCXK"></script>
 <script>
@@ -352,7 +394,7 @@
   </header>
 
   <section id="latest-video" aria-labelledby="latest-video-title">
-    <h2 id="latest-video-title">最新の【ガンプラ在庫速報】渋谷エリア</h2>
+    <h2 id="latest-video-title">最新の【ガンプラ在庫速報】｜渋谷エリア</h2>
     <p class="sec-lead">渋谷エリアの最新の在庫速報動画です。サムネイルを押すと再生が始まります。</p>
     <div class="video-card">
       <div class="video-lite" id="video-lite-shibuya">
@@ -366,6 +408,31 @@
         <p class="video-date">公開日：2026年11月21日</p>
       </div>
     </div>
+  </section>
+
+  <section id="patrol-report" class="patrol">
+    <h2>渋谷 巡回レポート</h2>
+    <div class="patrol-meta"><span class="badge red">最終巡回：2026年11月21日</span><span class="badge">掲載6店舗</span><span class="badge">価格は値札確認済みのみ掲載</span></div>
+    <p class="patrol-intro">2026年11月21日の在庫速報は、2026年11月20日に渋谷PARCO 5FへオープンしたばかりのTHE GUNDAM BASE SHIBUYA（ガンダムベース渋谷）が主役でした。渋谷はハチ公口側に5店が集中し、スクランブル交差点を渡れば東口のビックカメラまで歩いて回れるエリアです。見どころは大きく3つです。</p>
+    <div class="hl-grid">
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">THE GUNDAM BASE SHIBUYA</span><span class="big">11月20日オープン<br>ガンダムベース渋谷</span><span class="small">渋谷PARCO 5F</span></div><div class="hl-body"><span class="hl-badge">見どころ 1</span><h3>ガンダムベース渋谷が新しい目玉</h3><p>渋谷PARCO 5Fの公式ガンダムグッズ総合施設で、都内ではお台場の東京・東京ANNEXに次ぐ3店舗目です。約15種のガンプラを毎月入れ替える「SHIBUYA COLLECTION」エリアや、ガンダム胸像3体の展示があります。開店直後の2026年11月20日〜30日は事前抽選による入店整理券制でした。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">LABI SHIBUYA / BIC CAMERA</span><span class="big">新品の軸は<br>量販店2店</span><span class="small">LABI 6F／ビックカメラ本館4F</span></div><div class="hl-body"><span class="hl-badge">見どころ 2</span><h3>発売日・再販日は量販店2店から</h3><p>新作・再販のチェックは、道玄坂のヤマダデンキ LABI 渋谷店（6Fおもちゃ売場）と、東口のビックカメラ 渋谷東口店（本館4Fおもちゃ売場）の2店が軸です。どちらも10:00〜22:00営業で、Signature24対象店です。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">MANDARAKE SHIBUYA</span><span class="big">中古は<br>まんだらけ渋谷店</span><span class="small">渋谷BEAM B2F・12:00開店</span></div><div class="hl-body"><span class="hl-badge">見どころ 3</span><h3>絶版・中古は宇田川町で</h3><p>宇田川町の渋谷BEAM B2Fにある中古ホビーの大型店で、TOY売場にフィギュアやプラモデルなどの中古ホビーがあります。開店は12:00と遅めなので、午前中から回る場合は他の店の後に組み込んでください。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+    </div>
+    <h3 class="sub">店舗ごとの様子（2026年11月21日）</h3>
+    <div class="pr-grid">
+      <article class="pr-card"><div class="pr-head"><span class="num">1</span><h4>THE GUNDAM BASE SHIBUYA（ガンダムベース渋谷）</h4></div><p>渋谷PARCO 5F、ハチ公口から徒歩約6分の公式ガンダムグッズ総合施設です。2026年11月20日オープンで、11月20日〜30日は事前抽選による入店整理券制でした。営業時間は11:00〜21:00です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">2</span><h4>ヤマダデンキ LABI 渋谷店</h4></div><p>ハチ公口から徒歩約4分、道玄坂方面の大型店です。6Fがゲーム・おもちゃ・フィギュアの売場で、ガンプラ探しはまず6Fから。10:00〜22:00営業、Signature24対象店（LINEUP SIDE A・B）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">3</span><h4>MEGAドン・キホーテ 渋谷本店</h4></div><p>ハチ公口から徒歩約5分、宇田川町の大型店です。24時間営業・年中無休なので、他の店が閉まった後の夜のチェックにも使えます。ガンプラの品揃えは時期によって変わります。Signature24対象店（LINEUP SIDE A・B）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">4</span><h4>まんだらけ 渋谷店</h4></div><p>ハチ公口から徒歩約5分、渋谷BEAM B2Fの中古ホビー大型店です。TOY売場で中古ガンプラの掘り出し物を探せます。12:00〜20:00営業（買取受付は19:30まで）で、開店が遅めです。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">5</span><h4>バンダイナムコ Cross Store MAGNET by SHIBUYA109店</h4></div><p>ハチ公口から徒歩約2分、MAGNET by SHIBUYA109 B1Fの体験型施設です。一番くじオフィシャルショップ、TAMASHII NATIONS、30 MINUTES LABEL ZONEなど公式ショップが集まり、ガンダム関連のポップアップコーナーもあります。プラモデル専門店ではない点に注意してください。10:00〜21:00営業です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">6</span><h4>ビックカメラ 渋谷東口店</h4></div><p>宮益坂口から徒歩約2分、本館・別館の2館体制の大型店です。本館4Fにおもちゃ売場があり、ガンプラも取り扱います。東口側で唯一の量販店です。10:00〜22:00営業、Signature24対象店（LINEUP SIDE A）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+    </div>
+    <h3 class="sub">おすすめの回り方</h3>
+    <ol class="route-flow"><li><span class="stop"><b>1</b>ガンダムベース渋谷</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>2</b>LABI渋谷</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>3</b>MEGAドン・キホーテ</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>4</b>まんだらけ渋谷店</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>5</b>Cross Store</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>6</b>ビックカメラ渋谷東口店</span></li></ol>
+    <p class="route-note">モデルコース（移動約30分）と同じ順番です。ガンダムベース渋谷は11:00開店で、開店直後は抽選制だったため、入店方法を公式サイトで確認してからスタート時刻を調整してください。まんだらけ渋谷店は12:00開店なので、この順番だと開店後に合わせやすくなります。夜遅くなった場合は24時間営業のMEGAドン・キホーテ 渋谷本店を最後に回す手もあります。</p>
+    <div class="patrol-video"><p><b>動画で見る</b><br>この日の巡回の様子は、YouTube「ガンプラ4コマ漫画」の在庫速報で公開しています。</p><a class="ch-btn" href="https://youtu.be/WhGr7NGuVRw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>在庫速報を見る</a></div>
+    <p class="patrol-note">※在庫は2026年11月21日巡回時点の状況です。その後、売り切れの場合があります。値札で確認できた価格がないため、このレポートでは価格を掲載していません。</p>
   </section>
 
   <section id="stores">
@@ -685,6 +752,29 @@
     </div>
   </section>
 
+  <section id="faq">
+    <h2>渋谷でガンプラを買うときのよくある質問</h2>
+    <p class="sec-lead">2026年11月21日に実際に渋谷を巡回してきた立場から、よく聞かれる質問に答えます。</p>
+    <div class="tips">
+      <div class="tip">
+        <h3>渋谷でガンプラが買える店は、どの順番で回ればいいですか？</h3>
+        <p>このページでは6店を掲載しています。おすすめは、渋谷PARCOのTHE GUNDAM BASE SHIBUYA（ガンダムベース渋谷）→ヤマダデンキ LABI 渋谷店→MEGAドン・キホーテ 渋谷本店→まんだらけ 渋谷店→バンダイナムコ Cross Store→ビックカメラ 渋谷東口店の順で、移動は合計約30分が目安です（滞在時間は除きます）。ハチ公口側の5店はすべて徒歩6分圏内で、最後にスクランブル交差点を渡って東口のビックカメラへ抜けると、宮益坂口からすぐ駅に戻れます。</p>
+      </div>
+      <div class="tip">
+        <h3>新品と中古、それぞれどこで探せばいいですか？</h3>
+        <p>新品は、ガンダムベース渋谷（限定品・SHIBUYA COLLECTION）、LABI渋谷6F、ビックカメラ渋谷東口店本館4Fが軸で、MEGAドン・キホーテ渋谷本店も候補です。中古はまんだらけ渋谷店（渋谷BEAM B2F）のTOY売場が中心です。Cross Storeはプラモデル専門店ではなく、公式グッズ・フィギュア・一番くじが中心の施設なので、ガンプラ関連はポップアップコーナーや30 MINUTES LABEL ZONEをチェックしてください。</p>
+      </div>
+      <div class="tip">
+        <h3>再販日・発売日はいつ、どの店から行くのがいいですか？</h3>
+        <p>新作・再販のチェックはLABI渋谷（6F）とビックカメラ渋谷東口店（本館4F）の2店が軸で、どちらも10:00開店です。開店直後にどちらから回るか決めておくと効率的です。ガンダムベース渋谷は11:00開店で、混雑時は入店整理券制になる場合があるため、公式サイトの告知を先に確認してください。再販のタイミングは店舗ごとに異なるため、目当てのキットがあるかは来店前に電話で確認するのが確実です。</p>
+      </div>
+      <div class="tip">
+        <h3>中古ガンプラや絶版キットを探すならどこですか？</h3>
+        <p>まんだらけ渋谷店です。宇田川町の渋谷BEAM B2Fにある中古ホビーの大型店で、TOY売場にフィギュアやプラモデルなどの中古ホビーがあります。絶版キットや掘り出し物と出会えるかはその時次第で、買取も受け付けています。営業時間は12:00〜20:00（買取受付は19:30まで）と開店が遅めなので、午前中から回る日は量販店の後に組み込んでください。中古は一点物です。箱の状態表示を確認してから買ってください。</p>
+      </div>
+    </div>
+  </section>
+
   <section>
     <h2>巡るときのヒント</h2>
     <p class="sec-lead">&nbsp;</p>
@@ -716,13 +806,6 @@
       <a href="./#kanagawa">神奈川県・横須賀（1エリア）</a>
       <a href="./#tochigi">栃木県・宇都宮（1エリア）</a>
     </nav>
-  </section>
-
-  <section id="online-shopping">
-    <h2>ネットでガンプラを探す</h2>
-    <p class="ad-label">広告（楽天アフィリエイト）</p>
-    <div class="ad-box">
-    </div>
   </section>
 
   <footer>

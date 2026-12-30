@@ -361,6 +361,26 @@
   .hl-body p{margin:0;font-size:13.5px;color:var(--muted)}
   .hl-price{margin-top:auto;padding-top:8px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:20px;color:var(--accent);line-height:1.3}
   .hl-price small{display:block;font-size:12px;color:var(--muted);font-weight:700}
+  /* Patrol report (from akihabara.html) */
+  .patrol h3.sub{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:19px;margin:26px 0 14px;display:flex;align-items:center;gap:9px}
+  .patrol h3.sub::before{content:"";width:5px;height:21px;background:var(--gold);border-radius:99px;flex:none}
+  .pr-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:820px){.pr-grid{grid-template-columns:1fr}}
+  .pr-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+  .pr-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .pr-head .num{margin-top:0}
+  .pr-head h4{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16.5px;line-height:1.4}
+  .pr-card>p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+  .pr-prices{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .pr-prices li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--surface2);border-radius:10px;padding:7px 12px;font-size:13.5px}
+  .pr-prices .yen{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16px;color:var(--accent);white-space:nowrap}
+  .pr-prices .yen small{font-size:11px;color:var(--muted);font-weight:700}
+  .route-flow{list-style:none;margin:0;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .route-flow li{display:inline-flex;align-items:center;gap:8px}
+  .route-flow .stop{background:var(--chip);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700}
+  .route-flow .stop b{color:var(--accent);margin-right:6px;font-family:"Zen Kaku Gothic New",sans-serif}
+  .route-flow .arrow{color:var(--gold);font-weight:900}
+  .route-note{margin:12px 2px 0;font-size:14px;color:var(--muted)}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7HVFEWCXK"></script>
 <script>
@@ -435,6 +455,19 @@
       <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">YELLOW SUBMARINE</span><span class="big">特価札<br>あり</span><span class="small">セール表示を確認</span></div>
         <div class="hl-body"><span class="hl-badge">見どころ 3</span><h3>イエローサブマリンの特価</h3><p>HGダブルオークアンタとHGイモータルジャスティスガンダムの特価表示を確認しました。</p><p class="hl-price">1,200円<small>HGダブルオークアンタ特価（定価2,090円）／HGイモータルジャスティスガンダム特価1,900円（定価2,640円）</small></p></div></article>
     </div>
+    <h3 class="sub">店舗ごとの様子（2026年12月20日午後）</h3>
+    <div class="pr-grid">
+      <article class="pr-card"><div class="pr-head"><span class="num">1</span><h4>ビックカメラ 新宿東口店</h4></div><p>巡回の1店目、東口側の起点です。HGムラサメ改（先行量産型）の棚を確認しました。おもちゃ・ホビー売場でガンプラを取り扱います。</p><ul class="pr-prices"><li><span>HGムラサメ改（先行量産型）</span><span class="yen"><small>税込</small> 2,970円</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">2</span><h4>ヨドバシカメラ マルチメディア新宿東口 別館</h4></div><p>東口目の前の別館（カメラ・ゲーム・玩具・ホビー売場）です。本館の家電売場とは建物が分かれているので、ガンプラ目当てなら最初から別館を目指してください。この日の価格は掲載していません。</p></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">3</span><h4>ヤマダデンキ LABI新宿西口館</h4></div><p>東西自由通路で西口へ抜けて、西口の南側から回り始めました。おもちゃ・ホビー売場でガンプラを取り扱います。イエローサブマリン新宿店から目と鼻の先です。この日の価格は掲載していません。</p></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">4</span><h4>BOOKOFF PLUS 新宿駅西口店</h4></div><p>京王百貨店向かいの110ビル3F〜6Fに入る大型リユース店です。ホビー（フィギュア、プラモデル・模型など）の取扱いがあり、中古キットは入荷次第で品揃えが変わります。この日の価格は掲載していません。</p></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">5</span><h4>イエローサブマリン 新宿店</h4></div><p>AIビル2Fの総合店で、プラモデルとあわせて塗料や工具も揃えられます。この日は特価表示を確認しました。平日12:00開店と遅めなので、西口巡りでは開店後に着く順番がおすすめです。</p><ul class="pr-prices"><li><span>HGダブルオークアンタ（特価・定価2,090円）</span><span class="yen">1,200円</span></li><li><span>HGイモータルジャスティスガンダム（特価・定価2,640円）</span><span class="yen">1,900円</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">6</span><h4>ヨドバシカメラ 新宿西口本店（ホビー・おもちゃ館）</h4></div><p>νガンダムの山積みと、ポイントカードをお持ちのお客様に限りお一人様各種1点・合計3種までの購入制限の札を確認しました。ガンプラはホビー・おもちゃ館の1階〜4階のおもちゃ・ホビー売場です。この日の価格は掲載していません。</p></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">7</span><h4>ビックカメラ 新宿西口店</h4></div><p>巡回の最後、新宿西口ハルク2F〜6Fの店舗です。西口改札から地下通路でほぼ直結しています。日曜・祝日は20:00閉店と他店より早めに閉まります。この日の価格は掲載していません。</p></article>
+    </div>
+    <h3 class="sub">おすすめの回り方</h3>
+    <ol class="route-flow"><li><span class="stop"><b>1</b>ビックカメラ東口</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>2</b>ヨドバシ東口別館</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>3</b>ヤマダLABI西口</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>4</b>BOOKOFF PLUS西口</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>5</b>イエローサブマリン</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>6</b>ヨドバシ西口本店</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>7</b>ビックカメラ西口</span></li></ol>
+    <p class="route-note">東口の2店からスタートし、JR新宿駅の東西自由通路で西口へ抜けて、西口の5店を南から北へ上がるのがこの日の巡回順です。最速はヨドバシカメラ両店の9:30開店、イエローサブマリン新宿店は平日12:00開店と遅めなので、西口巡りでは開店後に着く順番がおすすめです。ビックカメラ新宿西口店は日曜・祝日が20:00閉店と早めなので、締めに回す日は閉店時刻に注意してください。特価品や中古品は在庫限りです。</p>
     <p>巡回の様子は最新の在庫速報動画でご覧いただけます。在庫は日々変わるため、目当てのキットがあるかは来店前にご確認ください。</p>
   </section>
 
@@ -784,6 +817,29 @@
         </li>
       </ol>
       <div class="course-total">移動時間の合計：<b>約34分</b>（5分＋3分＋10分＋2分＋4分＋2分＋6分＋2分）／各店30分ずつ見ると約4時間、東口だけなら2店で気軽に回れます。</div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>新宿でガンプラを買うときのよくある質問</h2>
+    <p class="sec-lead">2026年12月20日に実際に新宿駅周辺を巡回してきた立場から、よく聞かれる質問に答えます。</p>
+    <div class="tips">
+      <div class="tip">
+        <h3>どの店から回るのがおすすめですか？</h3>
+        <p>東口の2店（ビックカメラ新宿東口店、ヨドバシカメラ東口別館）からスタートし、JR新宿駅の東西自由通路で西口へ抜けて、西口の5店を南のLABIから北のビックカメラ（新宿西口ハルク内）へ上がるモデルコースが基本で、移動は合計約34分が目安です。2026年12月20日の巡回も東口2店と西口5店をこの流れで回りました。東口だけなら2店で気軽に回れます。</p>
+      </div>
+      <div class="tip">
+        <h3>新品と中古は、どの店で探せますか？</h3>
+        <p>掲載7店のうち新品はビックカメラ2店、ヨドバシカメラ2店、ヤマダデンキLABI、イエローサブマリンの6店、中古はBOOKOFF PLUS新宿駅西口店です。2026年12月20日の巡回では、ビックカメラ東口でHGムラサメ改（先行量産型）税込2,970円、イエローサブマリンでHGダブルオークアンタ特価1,200円（定価2,090円）などを確認しました（巡回時点の店頭表示）。ヨドバシ西口本店ではνガンダムの山積みと購入制限の札を確認していますが、この日の価格は掲載していません。</p>
+      </div>
+      <div class="tip">
+        <h3>再販日・発売日はいつ行けばいいですか？</h3>
+        <p>発売日・再販日は西口の2店からが基本形です。ヨドバシカメラ新宿西口本店は9:30開店、ビックカメラ新宿西口店は10:00開店です。東口のヨドバシカメラ別館も9:30開店なので、朝イチで回る日は東口から始める順番も組めます。イエローサブマリン新宿店は平日12:00開店と遅めなので、西口巡りでは開店後に着く順番がおすすめです。人気キットは入荷当日に売り切れることもあります。</p>
+      </div>
+      <div class="tip">
+        <h3>中古ガンプラを探すならどこがおすすめですか？</h3>
+        <p>BOOKOFF PLUS新宿駅西口店（京王百貨店向かいの110ビル3F〜6F、10:00〜22:00）です。公式の取扱商品にホビー（フィギュア、プラモデル・模型など）が含まれ、2026年12月20日の巡回でも立ち寄りました。この日の価格は掲載していません。中古キットは入荷次第で品揃えが変わる一点物なので、掘り出し物探しに向いた店舗です。状態を確認しながら探してください。</p>
+      </div>
     </div>
   </section>
 

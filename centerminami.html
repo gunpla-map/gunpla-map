@@ -323,6 +323,48 @@ dd a{font-weight:700;text-decoration:none}
 footer{margin-top:44px;border-top:1px solid var(--line);padding-top:20px;font-size:13px;color:var(--muted)}
 footer ul{margin:8px 0 0;padding-left:18px}
 footer a{word-break:break-all}
+  /* Patrol report / FAQ parts (groupB 2026-12-30) */
+  .patrol-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .patrol-intro{color:var(--muted);margin:0 0 20px;font-size:15px;max-width:860px}
+  .patrol-intro b{color:var(--ink)}
+  .hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 26px}
+  @media(max-width:860px){.hl-grid{grid-template-columns:1fr}}
+  .hl-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .hl-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .hl-visual{aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:18px}
+  @media (prefers-color-scheme: dark){.hl-visual{background:linear-gradient(135deg,#1d2c44,#2b4a73)}}
+  .hl-visual .big{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:23px;line-height:1.35}
+  .hl-visual .small{font-size:12.5px;font-weight:700;color:#bcd2ec;letter-spacing:.05em}
+  .hl-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .hl-badge{align-self:flex-start;background:var(--accent);color:#fff;font-size:11.5px;font-weight:900;letter-spacing:.05em;padding:3px 10px;border-radius:999px}
+  .hl-body h3{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:17.5px;line-height:1.45}
+  .hl-body p{margin:0;font-size:13.5px;color:var(--muted)}
+  .hl-price{margin-top:auto;padding-top:8px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:20px;color:var(--accent);line-height:1.3}
+  .hl-price small{display:block;font-size:12px;color:var(--muted);font-weight:700}
+  .patrol h3.sub{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:19px;margin:26px 0 14px;display:flex;align-items:center;gap:9px}
+  .patrol h3.sub::before{content:"";width:5px;height:21px;background:var(--gold);border-radius:99px;flex:none}
+  .pr-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:820px){.pr-grid{grid-template-columns:1fr}}
+  .pr-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+  .pr-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .pr-head .num{margin-top:0}
+  .pr-head h4{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16.5px;line-height:1.4}
+  .pr-card>p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+  .pr-prices{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .pr-prices li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--surface2);border-radius:10px;padding:7px 12px;font-size:13.5px}
+  .pr-prices .yen{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16px;color:var(--accent);white-space:nowrap}
+  .pr-prices .yen small{font-size:11px;color:var(--muted);font-weight:700}
+  .route-flow{list-style:none;margin:0;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .route-flow li{display:inline-flex;align-items:center;gap:8px}
+  .route-flow .stop{background:var(--chip);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700}
+  .route-flow .stop b{color:var(--accent);margin-right:6px;font-family:"Zen Kaku Gothic New",sans-serif}
+  .route-flow .arrow{color:var(--gold);font-weight:900}
+  .route-note{margin:12px 2px 0;font-size:14px;color:var(--muted)}
+  .patrol-video{margin-top:22px;background:var(--navy);border-radius:var(--radius);padding:20px 22px;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;box-shadow:var(--shadow)}
+  @media (prefers-color-scheme: dark){.patrol-video{background:#1d2c44}}
+  .patrol-video p{margin:0;font-size:14.5px;color:#e6eef8}
+  .patrol-video p b{color:#fff}
+  .patrol-note{margin:14px 2px 0;font-size:12.5px;color:var(--muted)}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7HVFEWCXK"></script>
 <script>
@@ -379,6 +421,30 @@ gtag('config', 'G-C7HVFEWCXK');
 </div>
 </div>
 </section>
+
+  <section id="patrol-report" class="patrol">
+    <h2>センター南 巡回レポート</h2>
+    <div class="patrol-meta"><span class="badge red">最終巡回：2026年11月22日</span><span class="badge">掲載5店舗</span><span class="badge">価格は値札確認済みのみ掲載</span></div>
+    <p class="patrol-intro">2026年11月22日の在庫速報は、センター南駅前のトイザらス・ベビーザらス 港北ニュータウン店が主役でした。センター南は駅前の3店から北へ進み、センター北駅周辺の2店まで一筆書きで回れるエリアです。見どころは大きく3つです。</p>
+    <div class="hl-grid">
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">TOYS R US KOHOKU NEW TOWN</span><span class="big">駅前キーサウス<br>アーチ館2F</span><span class="small">センター南駅から徒歩約3分</span></div><div class="hl-body"><span class="hl-badge">見どころ 1</span><h3>トイザらスは再販チェックの軸</h3><p>キーサウス アーチ館2Fの玩具・ベビー用品の大型専門店です。ガンプラ売場もあり、再販チェックに外せない一店です。10:00〜20:00営業、Signature24対象店（LINEUP SIDE A・B）です。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">KOJIMA BIC CAMERA / YAMADA</span><span class="big">新品は量販店<br>あわせて3店</span><span class="small">全店10:00開店</span></div><div class="hl-body"><span class="hl-badge">見どころ 2</span><h3>新品は3店で見比べ</h3><p>新品はコジマ×ビックカメラ 港北東急S.C.店、トイザらス・ベビーザらス 港北ニュータウン店、ヤマダデンキ Tecc LIFE SELECT 港北センター店の3店です。開店は全店10:00で、センター北側のヤマダデンキは21:00まで開いています。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">HOBBY OFF / BOOKOFF</span><span class="big">中古は2店で<br>見比べ</span><span class="small">ホビーオフ／BOOKOFF SUPER BAZAAR</span></div><div class="hl-body"><span class="hl-badge">見どころ 3</span><h3>中古の締めはセンター北側</h3><p>中古はオフハウス・ホビーオフ コーナン港北センター南店と、BOOKOFF SUPER BAZAAR ノースポート・モール店の2店です。品揃えが違うので両方見るのがおすすめで、最後のBOOKOFFはセンター北駅のすぐそばです。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+    </div>
+    <h3 class="sub">店舗ごとの様子（2026年11月22日）</h3>
+    <div class="pr-grid">
+      <article class="pr-card"><div class="pr-head"><span class="num">1</span><h4>コジマ×ビックカメラ 港北東急S.C.店</h4></div><p>センター南駅から徒歩約3分、港北東急S.C.（B館1F・2F）の大型店です。家電と一緒におもちゃ・ホビー売場があり、ガンプラも取り扱います。センター南巡りの起点に最適です。10:00〜20:00営業、Signature24対象店（LINEUP SIDE A・B）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">2</span><h4>トイザらス・ベビーザらス 港北ニュータウン店</h4></div><p>センター南駅から徒歩約3分、キーサウス アーチ館2Fの玩具・ベビー用品の大型専門店です。ガンプラ売場もあり、再販チェックに外せない一店です。10:00〜20:00営業、Signature24対象店（LINEUP SIDE A・B）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">3</span><h4>オフハウス・ホビーオフ コーナン港北センター南店</h4></div><p>センター南駅から徒歩約3分、コーナン港北センター南モール3Fのリユース複合店です。ホビーオフでは中古ガンプラやフィギュア、カードなどの掘り出し物探しが楽しめます。買取も行っています。10:00〜20:00営業です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">4</span><h4>ヤマダデンキ Tecc LIFE SELECT 港北センター店</h4></div><p>センター北駅から徒歩約7分、ルララこうほく内（1〜3F）の大型家電店です。おもちゃ・ホビー売場があり、21:00まで開いているので、センター南側の店を見た後の駆け込みにも使えます。10:00〜21:00営業、Signature24対象店（LINEUP SIDE A・B）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">5</span><h4>BOOKOFF SUPER BAZAAR ノースポート・モール店</h4></div><p>センター北駅から徒歩約2分、ノースポート・モール1Fの大型リユース店です。中古ガンプラの品揃えも豊富です。センター南駅から巡る場合も、ヤマダデンキから徒歩約10分で着くので、ルートの締めに組み込めます。10:00〜21:00営業（買取受付は20:00まで）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+    </div>
+    <h3 class="sub">おすすめの回り方</h3>
+    <ol class="route-flow"><li><span class="stop"><b>1</b>コジマ×ビックカメラ港北東急S.C.店</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>2</b>トイザらス港北ニュータウン店</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>3</b>ホビーオフ コーナン港北センター南店</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>4</b>ヤマダデンキ港北センター店</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>5</b>BOOKOFFノースポート・モール店</span></li></ol>
+    <p class="route-note">モデルコース（移動約35分）と同じ順番です。センター南駅前の3店を回り、そのまま北へ進んでヤマダデンキ、BOOKOFF SUPER BAZAARと進み、センター北駅で締めます。往路はセンター南駅、復路はセンター北駅と使い分けると効率的です。夕方遅めの巡回では、21:00まで開いているセンター北側の2店を最後に回るのがコツです。</p>
+    <div class="patrol-video"><p><b>動画で見る</b><br>この日の巡回の様子は、YouTube「ガンプラ4コマ漫画」の在庫速報で公開しています。</p><a class="ch-btn" href="https://youtu.be/a8St6Jo5MKE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>在庫速報を見る</a></div>
+    <p class="patrol-note">※在庫は2026年11月22日巡回時点の状況です。その後、売り切れの場合があります。値札で確認できた価格がないため、このレポートでは価格を掲載していません。</p>
+  </section>
 
   <section id="stores">
     <h2>センター南駅周辺のガンプラ販売店一覧</h2>
@@ -659,6 +725,29 @@ gtag('config', 'G-C7HVFEWCXK');
 <div class="course-total">移動時間の合計：<b>約35分</b>（3分＋3分＋6分＋13分＋10分）／各店30分ずつ見ると半日コース。夕方遅めの巡回では、21:00まで開いているセンター北側の2店を最後に回るのがコツです。</div>
 </div>
 </section>
+
+  <section id="faq">
+    <h2>センター南でガンプラを買うときのよくある質問</h2>
+    <p class="sec-lead">2026年11月22日に実際にセンター南を巡回してきた立場から、よく聞かれる質問に答えます。</p>
+    <div class="tips">
+      <div class="tip">
+        <h3>センター南でガンプラが買える店は、どの順番で回ればいいですか？</h3>
+        <p>このページでは5店を掲載しています。おすすめは、コジマ×ビックカメラ 港北東急S.C.店→トイザらス・ベビーザらス 港北ニュータウン店→オフハウス・ホビーオフ コーナン港北センター南店→ヤマダデンキ Tecc LIFE SELECT 港北センター店→BOOKOFF SUPER BAZAAR ノースポート・モール店の順で、移動は合計約35分が目安です（滞在時間は除きます）。駅前の3店はセンター南駅から徒歩約3分で、北側の2店はセンター北駅が最寄りです。帰りはセンター北駅から電車に乗るのが楽です。</p>
+      </div>
+      <div class="tip">
+        <h3>新品と中古、それぞれどこで探せばいいですか？</h3>
+        <p>新品はコジマ×ビックカメラ 港北東急S.C.店、トイザらス・ベビーザらス 港北ニュータウン店、ヤマダデンキ Tecc LIFE SELECT 港北センター店の3店で、いずれもSignature24対象店（LINEUP SIDE A・B）です。中古はオフハウス・ホビーオフ コーナン港北センター南店とBOOKOFF SUPER BAZAAR ノースポート・モール店の2店で、品揃えが違うので両方見るのがおすすめです。</p>
+      </div>
+      <div class="tip">
+        <h3>再販日・発売日はいつ、どの店から行くのがいいですか？</h3>
+        <p>開店は全店10:00です。発売日・再販日は、駅前のコジマ×ビックカメラとトイザらスから回り、北へ進んでヤマダデンキへ向かうモデルコースの順番が基本です。センター南側の3店は20:00閉店、センター北側のヤマダデンキとBOOKOFFは21:00閉店なので、夕方遅めの巡回ではセンター北側の2店を最後に回してください。再販のタイミングは店舗ごとに異なるため、目当てのキットがあるかは来店前に電話で確認するのが確実です。</p>
+      </div>
+      <div class="tip">
+        <h3>中古ガンプラを探すならどこですか？</h3>
+        <p>オフハウス・ホビーオフ コーナン港北センター南店と、BOOKOFF SUPER BAZAAR ノースポート・モール店の2店です。ホビーオフはコーナン港北センター南モール3Fで中古ガンプラやフィギュアの掘り出し物探しが楽しめ、BOOKOFFはノースポート・モール1Fの大型リユース店で中古ガンプラの品揃えも豊富です。どちらも買取を行っています。中古は一点物です。箱の状態表示を確認してから買ってください。</p>
+      </div>
+    </div>
+  </section>
 
 <section>
 <h2>巡るときのヒント</h2>

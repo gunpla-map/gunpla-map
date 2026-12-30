@@ -296,6 +296,48 @@
   footer{margin-top:44px;border-top:1px solid var(--line);padding-top:20px;font-size:13px;color:var(--muted)}
   footer ul{margin:8px 0 0;padding-left:18px}
   footer a{word-break:break-all}
+  /* Patrol report / FAQ parts (groupB 2026-12-30) */
+  .patrol-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .patrol-intro{color:var(--muted);margin:0 0 20px;font-size:15px;max-width:860px}
+  .patrol-intro b{color:var(--ink)}
+  .hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 26px}
+  @media(max-width:860px){.hl-grid{grid-template-columns:1fr}}
+  .hl-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .hl-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .hl-visual{aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:18px}
+  @media (prefers-color-scheme: dark){.hl-visual{background:linear-gradient(135deg,#1d2c44,#2b4a73)}}
+  .hl-visual .big{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:23px;line-height:1.35}
+  .hl-visual .small{font-size:12.5px;font-weight:700;color:#bcd2ec;letter-spacing:.05em}
+  .hl-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .hl-badge{align-self:flex-start;background:var(--accent);color:#fff;font-size:11.5px;font-weight:900;letter-spacing:.05em;padding:3px 10px;border-radius:999px}
+  .hl-body h3{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:17.5px;line-height:1.45}
+  .hl-body p{margin:0;font-size:13.5px;color:var(--muted)}
+  .hl-price{margin-top:auto;padding-top:8px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:20px;color:var(--accent);line-height:1.3}
+  .hl-price small{display:block;font-size:12px;color:var(--muted);font-weight:700}
+  .patrol h3.sub{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:19px;margin:26px 0 14px;display:flex;align-items:center;gap:9px}
+  .patrol h3.sub::before{content:"";width:5px;height:21px;background:var(--gold);border-radius:99px;flex:none}
+  .pr-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:820px){.pr-grid{grid-template-columns:1fr}}
+  .pr-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+  .pr-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .pr-head .num{margin-top:0}
+  .pr-head h4{margin:0;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16.5px;line-height:1.4}
+  .pr-card>p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+  .pr-prices{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .pr-prices li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--surface2);border-radius:10px;padding:7px 12px;font-size:13.5px}
+  .pr-prices .yen{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16px;color:var(--accent);white-space:nowrap}
+  .pr-prices .yen small{font-size:11px;color:var(--muted);font-weight:700}
+  .route-flow{list-style:none;margin:0;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .route-flow li{display:inline-flex;align-items:center;gap:8px}
+  .route-flow .stop{background:var(--chip);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700}
+  .route-flow .stop b{color:var(--accent);margin-right:6px;font-family:"Zen Kaku Gothic New",sans-serif}
+  .route-flow .arrow{color:var(--gold);font-weight:900}
+  .route-note{margin:12px 2px 0;font-size:14px;color:var(--muted)}
+  .patrol-video{margin-top:22px;background:var(--navy);border-radius:var(--radius);padding:20px 22px;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;box-shadow:var(--shadow)}
+  @media (prefers-color-scheme: dark){.patrol-video{background:#1d2c44}}
+  .patrol-video p{margin:0;font-size:14.5px;color:#e6eef8}
+  .patrol-video p b{color:#fff}
+  .patrol-note{margin:14px 2px 0;font-size:12.5px;color:var(--muted)}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7HVFEWCXK"></script>
 <script>
@@ -339,7 +381,7 @@
   </header>
 
   <section id="latest-video" aria-labelledby="latest-video-title">
-    <h2 id="latest-video-title">池袋エリアの最新の在庫速報動画</h2>
+    <h2 id="latest-video-title">最新の【ガンプラ在庫速報】｜池袋エリア</h2>
     <p class="sec-lead">このエリアの最新の【ガンプラ在庫速報】です。サムネイルを押すと、その場で動画が再生されます。</p>
     <div class="video-card">
       <button type="button" class="video-facade" id="video-facade" aria-label="動画を再生する：【ガンプラ在庫速報】 池袋駅周辺 ヨドバシカメラ 2026年10月25日 再販情報 午後1時00分 販売状況 ガンプラ">
@@ -351,6 +393,30 @@
         <p class="video-date">公開日：2026年10月25日</p>
       </div>
     </div>
+  </section>
+
+  <section id="patrol-report" class="patrol">
+    <h2>池袋 巡回レポート</h2>
+    <div class="patrol-meta"><span class="badge red">最終巡回：2026年10月25日</span><span class="badge">掲載5店舗</span><span class="badge">価格は値札確認済みのみ掲載</span></div>
+    <p class="patrol-intro">2026年10月25日の在庫速報は、池袋駅東口のヨドバシカメラ マルチメディア池袋が主役でした。池袋は東口に4店、西口に1店が集まり、駅の地下通路で東西を行き来できるエリアです。見どころは大きく3つです。</p>
+    <div class="hl-grid">
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">YODOBASHI IKEBUKURO</span><span class="big">5Fプラモコーナー<br>棚6列分の物量</span><span class="small">東口・駅直結、9:30開店</span></div><div class="hl-body"><span class="hl-badge">見どころ 1</span><h3>ヨドバシ池袋は物量が自慢</h3><p>旧西武池袋本店の建物に2026年6月30日オープンした関東最大級店舗で、池袋駅とは地下通路で直結しています。5Fがおもちゃ・ホビー・ゲームのフロアで、プラモデルコーナーは棚6列分の物量です。5店の中でいちばん早い9:30開店です。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">LABI IKEBUKURO</span><span class="big">6Fガンダム<br>コーナー</span><span class="small">東口から徒歩約5分</span></div><div class="hl-body"><span class="hl-badge">見どころ 2</span><h3>LABI池袋本店も品揃えが軸</h3><p>2025年9月に旗艦店としてリニューアルオープンした大型店です。6F「ワールド・トイ・ステーション」には品ぞろえをうたうガンダムコーナーがあり、ガンプラコーナーの両サイドには巨大なガンダムとトランスフォーマーのフィギュアが並びます。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+      <article class="hl-card"><div class="hl-visual" aria-hidden="true"><span class="small">MANDARAKE NAYUTA</span><span class="big">中古は<br>まんだらけ那由多</span><span class="small">P'PARCO B2F・12:00開店</span></div><div class="hl-body"><span class="hl-badge">見どころ 3</span><h3>中古・絶版は那由多で</h3><p>池袋PARCOの別館P'PARCO地下2階にある、まんだらけのTOY専門店です。アクションフィギュアと並んでガンプラも取り扱い、中古の掘り出し物や絶版キット探しの一軒です。開店は12:00と遅めです。</p><p class="hl-price"><small>価格は値札確認済み情報がないため掲載していません</small></p></div></article>
+    </div>
+    <h3 class="sub">店舗ごとの様子（2026年10月25日）</h3>
+    <div class="pr-grid">
+      <article class="pr-card"><div class="pr-head"><span class="num">1</span><h4>ヨドバシカメラ マルチメディア池袋</h4></div><p>池袋駅東口・地下通路直結の大型店です。5Fがおもちゃ・ホビー・ゲームのフロアで、プラモデルコーナーは棚6列分の物量です。9:30〜22:00営業と5店の中でいちばん早く開きます。Signature24対象店（LINEUP SIDE A・B）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">2</span><h4>ヤマダデンキ LABI 池袋本店</h4></div><p>東口から徒歩約5分の大型店です。6F「ワールド・トイ・ステーション」にガンダムコーナーがあります。10:00〜22:00営業、Signature24対象店（LINEUP SIDE A・B）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">3</span><h4>ビックカメラ 池袋本店</h4></div><p>東口から徒歩約3分の本店です。2025年11月のリニューアルで、7Fはゲーム・おもちゃにポップアップストアが加わりました。ガンプラ探しは7Fが入口です。10:00〜22:00営業、Signature24対象店（LINEUP SIDE A・B）です。近くの「池袋 カメラ・パソコン館」はカメラとパソコン専門なので間違えないでください。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">4</span><h4>まんだらけ 那由多</h4></div><p>東口から徒歩約1分、池袋PARCO P'PARCO B2FのTOY専門店です。中古ガンプラの掘り出し物や絶版キット探しの一軒で、買取も受け付けています。12:00〜20:00営業（買取受付は19:30まで）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+      <article class="pr-card"><div class="pr-head"><span class="num">5</span><h4>ビックカメラ 池袋西口店</h4></div><p>西口から徒歩約4分、西口側で唯一の掲載店です。7Fがおもちゃ・ゲームのフロアです。10:00〜21:00営業で、東口の量販店3店より閉店が1時間早い点に注意してください。Signature24対象店（LINEUP SIDE A・B）です。</p><ul class="pr-prices"><li><span>価格情報なし（値札確認済みの価格がないため掲載していません）</span></li></ul></article>
+    </div>
+    <h3 class="sub">おすすめの回り方</h3>
+    <ol class="route-flow"><li><span class="stop"><b>1</b>ヨドバシカメラ池袋</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>2</b>LABI池袋本店</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>3</b>ビックカメラ池袋本店</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>4</b>まんだらけ那由多</span><span class="arrow" aria-hidden="true">→</span></li><li><span class="stop"><b>5</b>ビックカメラ池袋西口店</span></li></ol>
+    <p class="route-note">モデルコース（移動約24分）と同じ順番です。ヨドバシカメラだけ9:30開店と30分早いので、朝はヨドバシから始めると効率的です。まんだらけ那由多は12:00開店のため4番目に置き、東口の量販店3店を先に済ませてから開店に合わせます。最後のビックカメラ池袋西口店へは駅の地下通路で移動でき、閉店は21:00です。</p>
+    <div class="patrol-video"><p><b>動画で見る</b><br>この日の巡回の様子は、YouTube「ガンプラ4コマ漫画」の在庫速報で公開しています。</p><a class="ch-btn" href="https://youtu.be/-kY2fXbgYz8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>在庫速報を見る</a></div>
+    <p class="patrol-note">※在庫は2026年10月25日巡回時点の状況です。その後、売り切れの場合があります。値札で確認できた価格がないため、このレポートでは価格を掲載していません。</p>
   </section>
 
   <section id="stores">
@@ -635,6 +701,29 @@
         </li>
       </ol>
       <div class="course-total">移動時間の合計：<b>約24分</b>（2分＋4分＋4分＋2分＋8分＋4分）／各店30分ずつ見ると約3時間のコースになります。那由多は4番目なので、東口の量販店3店を先に済ませてから12:00の開店に合わせやすくなっています。</div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>池袋でガンプラを買うときのよくある質問</h2>
+    <p class="sec-lead">2026年10月25日に実際に池袋を巡回してきた立場から、よく聞かれる質問に答えます。</p>
+    <div class="tips">
+      <div class="tip">
+        <h3>池袋でガンプラが買える店は、どの順番で回ればいいですか？</h3>
+        <p>このページでは5店を掲載しています。おすすめは、ヨドバシカメラ マルチメディア池袋→ヤマダデンキ LABI 池袋本店→ビックカメラ 池袋本店→まんだらけ 那由多→ビックカメラ 池袋西口店の順で、移動は合計約24分が目安です（滞在時間は除きます）。東口の4店はすべて徒歩5分圏内で、西口のビックカメラへは駅の地下通路で移動できるため、天気が悪い日でも傘なしで5店を回れます。</p>
+      </div>
+      <div class="tip">
+        <h3>新品と中古、それぞれどこで探せばいいですか？</h3>
+        <p>新品は東口の量販店3店（ヨドバシカメラ5F、LABI池袋本店6Fガンダムコーナー、ビックカメラ池袋本店7F）が軸で、西口のビックカメラ池袋西口店7Fが最後のチェック先です。中古はまんだらけ那由多（P'PARCO B2F）が中心です。ヨドバシとLABIはプラモ売場の物量・品揃えが自慢の2店なので、新作・再販の物量勝負はこの2店からどうぞ。</p>
+      </div>
+      <div class="tip">
+        <h3>再販日・発売日はいつ、どの店から行くのがいいですか？</h3>
+        <p>ヨドバシカメラ マルチメディア池袋は9:30開店と、他の量販店（10:00開店）より30分早く開きます。発売日・再販日の朝は、駅直結のヨドバシ5Fから巡り始めて、LABI池袋本店6F、ビックカメラ池袋本店7Fへ進む順が効率的です。再販のタイミングは店舗ごとに異なるため、目当てのキットがあるかは来店前に電話で確認するのが確実です。</p>
+      </div>
+      <div class="tip">
+        <h3>中古ガンプラや絶版キットを探すならどこですか？</h3>
+        <p>まんだらけ那由多です。池袋PARCOの別館P'PARCO地下2階にあるTOY専門店で、超合金やMETAL BUILDなどのアクションフィギュアと並んでガンプラも取り扱っています。営業時間は12:00〜20:00（買取受付は19:30まで）と開店が遅めなので、午前中の巡回には組み込まず、量販店の後に回るのがおすすめです。乙女ロード側の池袋店（ラララ）は女性向け商品が中心で、TOY・ガンプラ狙いは那由多です。中古は一点物です。箱の状態表示を確認してから買ってください。</p>
+      </div>
     </div>
   </section>
 
